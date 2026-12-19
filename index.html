@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d1117">
+  <meta name="description" content="Una cápsula de tiempo hecha con amor.">
+  <title>Ábrelo cuando... ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="app-shell">
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">♡</span>
+        NUESTRA CÁPSULA
+      </div>
+
+      <div class="anniversary">
+        <span class="anniversary-dot"></span>
+        <span id="together-counter">Dos años juntos ♡</span>
+      </div>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">UN REGALO PARA CUALQUIER DISTANCIA</p>
+
+      <h1>Ábrelo <em>cuando...</em></h1>
+
+      <p class="intro-copy">
+        Hay abrazos que viajan en palabras.
+        Guarda aquí un pedacito de mí para esos momentos
+        en los que quieras sentirme cerca.
+      </p>
+    </section>
+
+    <!-- GATITO RAGDOLL -->
+    <section class="capsule-stage">
+
+      <div class="cat-stage" id="cat-stage">
+
+        <svg class="ragdoll" id="ragdoll"
+          viewBox="0 0 180 150"
+          xmlns="http://www.w3.org/2000/svg">
+
+          <g class="cat-tail">
+            <path d="M132 108 C164 105 167 77 151 67 C141 61 135 72 144 78"/>
+          </g>
+
+          <ellipse class="cat-shadow" cx="91" cy="133" rx="48" ry="7"/>
+
+          <g>
+            <ellipse class="fur" cx="91" cy="100" rx="48" ry="30"/>
+            <ellipse class="patch" cx="124" cy="102" rx="15" ry="25"/>
+
+            <ellipse class="fur" cx="65" cy="120" rx="13" ry="14"/>
+            <ellipse class="patch" cx="65" cy="122" rx="8" ry="10"/>
+
+            <ellipse class="fur" cx="113" cy="120" rx="13" ry="14"/>
+            <ellipse class="patch" cx="113" cy="122" rx="8" ry="10"/>
+          </g>
+
+          <g>
+            <path class="fur"
+              d="M48 57 Q43 19 65 34 Q88 17 111 34 Q137 19 132 59 Q136 94 91 98 Q45 94 48 57Z"/>
+
+            <path class="patch"
+              d="M48 57 Q43 19 65 34 Q72 39 73 55 Q62 65 50 66Z"/>
+
+            <path class="patch"
+              d="M111 34 Q137 19 132 59 Q131 66 119 68 Q108 58 111 34Z"/>
+
+            <path class="mask"
+              d="M66 53 Q77 45 90 56 Q104 45 115 53 Q116 72 91 77 Q66 72 66 53Z"/>
+
+            <ellipse class="muzzle" cx="91" cy="76" rx="17" ry="11"/>
+
+            <path class="nose" d="M87 73 Q91 69 95 73 L91 77Z"/>
+
+            <path class="mouth"
+              d="M91 77 Q88 83 83 81 M91 77 Q94 83 99 81"/>
+
+            <g class="eyes">
+              <path class="eye" d="M70 61 Q78 55 85 61"/>
+              <path class="eye" d="M97 61 Q104 55 112 61"/>
+            </g>
+
+            <g class="closed-eyes">
+              <path d="M70 61 Q78 67 85 61 M97 61 Q104 67 112 61"/>
+            </g>
+
+            <g class="whiskers">
+              <path d="M71 77 L48 73 M72 82 L50 85"/>
+              <path d="M109 77 L132 73 M108 82 L130 85"/>
+            </g>
+          </g>
+
+          <g class="paw-tap">
+            <ellipse cx="139" cy="111" rx="11" ry="7"/>
+          </g>
+
+        </svg>
+
+        <span class="cat-caption">tu mensajero peludo ♡</span>
+      </div>
+
+      <!-- SOBRES -->
+      <div class="envelopes-grid" id="envelopes-grid">
+
+        <button class="envelope-card" data-letter="0">
+          <span class="envelope-number">01</span>
+          <span class="paw-icon">🐾</span>
+          <span class="envelope-title">Cuando me extrañes mucho</span>
+          <span class="envelope-hint">Un abrazo en palabras</span>
+        </button>
+
+        <button class="envelope-card" data-letter="1">
+          <span class="envelope-number">02</span>
+          <span class="paw-icon">🐾</span>
+          <span class="envelope-title">Cuando estés triste</span>
+          <span class="envelope-hint">Un poquito de luz</span>
+        </button>
+
+        <button class="envelope-card" data-letter="2">
+          <span class="envelope-number">03</span>
+          <span class="paw-icon">🐾</span>
+          <span class="envelope-title">Cuando no puedas dormir</span>
+          <span class="envelope-hint">Buenas noches, amor</span>
+        </button>
+
+        <button class="envelope-card" data-letter="3">
+          <span class="envelope-number">04</span>
+          <span class="paw-icon">🐾</span>
+          <span class="envelope-title">Cuando quieras reírte</span>
+          <span class="envelope-hint">Una dosis de tonterías</span>
+        </button>
+
+      </div>
+    </section>
+
+    <p class="bottom-note">
+      ✦ Hecho con amor, sin importar los kilómetros ✦
+    </p>
+
+  </main>
+
+  <!-- VENTANA DE LAS CARTAS -->
+  <div class="letter-overlay" id="letter-overlay" aria-hidden="true">
+
+    <article class="letter-modal"
+      id="letter-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="letter-heading"
+      tabindex="-1">
+
+      <button class="close-letter" id="close-letter"
+        aria-label="Cerrar carta">×</button>
+
+      <p class="letter-kicker" id="letter-kicker">
+        UNA CARTITA PARA TI
+      </p>
+
+      <h2 id="letter-heading"></h2>
+
+      <p class="letter-message" id="letter-message"></p>
+
+      <!-- FOTO -->
+      <figure class="memory-photo">
+
+        <img id="letter-photo"
+          alt="Un recuerdo de nosotros"
+          hidden>
+
+        <figcaption id="photo-fallback">
+          <span>♡</span>
+          <br>
+          Un recuerdo bonito
+          <small>Aquí va nuestra foto</small>
+        </figcaption>
+
+      </figure>
+
+      <!-- AUDIO -->
+      <div class="audio-wrap" id="audio-wrap" hidden>
+
+        <div class="audio-label">
+          <span>♫</span>
+          Mi voz, solo para ti
+        </div>
+
+        <audio id="letter-audio" controls preload="none"></audio>
+
+      </div>
+
+      <!-- CUPÓN -->
+      <section class="coupon">
+
+        <div class="coupon-icon">🎟</div>
+
+        <div class="coupon-copy">
+          <p class="coupon-label">UN VALE POR</p>
+          <h3 id="coupon-title"></h3>
+          <p class="coupon-subtitle">
+            Válido siempre. No tiene fecha de caducidad.
+          </p>
+        </div>
+
+        <button class="redeem-button" id="redeem-button">
+          Canjear vale
+        </button>
+
+        <p class="redeem-message" id="redeem-message" hidden>
+          SOLO SIRVE SI ME MANDAS CAPTURA DE ESTA PARTE
+          Y ME DICES TE AMO ;=)
+        </p>
+
+      </section>
+
+      <button class="back-link" id="back-link">
+        ← Volver a la cápsula
+      </button>
+
+    </article>
+  </div>
+
+  <footer class="footer">
+    CON TODO MI CARIÑO <span>♥</span>
+  </footer>
+
+</body>
+</html>
